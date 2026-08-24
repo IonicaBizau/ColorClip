@@ -1,0 +1,26 @@
+{
+  "name": "colorclip",
+  "version": "1.0.0",
+  "description": "Pick color. Send to clipboard.",
+  "keywords": [
+    "color",
+    "clipboard",
+    "picker",
+    "free"
+  ],
+  "homepage": "https://github.com/IonicaBizau/ColorClip#readme",
+  "bugs": {
+    "url": "https://github.com/IonicaBizau/ColorClip/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IonicaBizau/ColorClip.git"
+  },
+  "license": "MIT",
+  "author": "Ionică Bizău <bizauionica@gmail.com>",
+  "type": "commonjs",
+  "main": "build.sh",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
