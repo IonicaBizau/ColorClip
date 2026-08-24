@@ -22,5 +22,27 @@
   "main": "build.sh",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "blah": {
+    "show_installation": false,
+    "h_img": "https://i.imgur.com/YROnE7q.png",
+    "h_url": "https://ionicabizau.net/ColorClip",
+    "title": "🎨 ColorClip",
+    "description": [
+      "A minimal, beautiful macOS menu bar color picker. Click the swatch in the topbar, pick any color on screen with the native macOS magnifier loupe, and its #RRGGBB HEX value is copied to your clipboard.",
+      "<center><h2><a href='https://ionicabizau.net/ColorClip'>☁️ Download & Install</a></h2></center>",
+      {
+        "ul": [
+          "🚀 <kbd>⇧⌘C</kbd> picks from anywhere, without opening the menu (the shortcut is configurable in the popover).",
+          "💻 Lives in the menu bar — no Dock icon.",
+          "🎨 Copies in the format you choose: HEX, RGB, RGBA, HSL, HSB or SwiftUI Color.",
+          "🖌 Remembers the last 8 colors; click a swatch to re-copy.",
+          "🔑 Optional launch-at-login toggle.",
+          "⚙️ Built with Swift Package Manager — compiles with a single command, no Xcode project and no Xcode IDE.",
+          "⚡ Lightweight (<1MB), fast, and free."
+        ]
+      },
+      "[![](https://i.imgur.com/tvGwWMJ.png)](https://ionicabizau.net/ColorClip)"
+    ]
   }
 }

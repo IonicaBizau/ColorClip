@@ -7,6 +7,7 @@
 
 
 
+[![colorclip](https://i.imgur.com/YROnE7q.png)](https://ionicabizau.net/ColorClip)
 
 
 
@@ -17,7 +18,8 @@
 
 
 
-# colorclip
+
+# 🎨 ColorClip
 
  [![Support me on Patreon][badge_patreon]][patreon] [![Buy me a book][badge_amazon]][amazon] [![PayPal][badge_paypal_donate]][paypal-donations] [![Ask me anything](https://img.shields.io/badge/ask%20me-anything-1abc9c.svg)](https://github.com/IonicaBizau/ama) [![Version](https://img.shields.io/npm/v/colorclip.svg)](https://www.npmjs.com/package/colorclip) [![Downloads](https://img.shields.io/npm/dt/colorclip.svg)](https://www.npmjs.com/package/colorclip) [![Get help on Codementor](https://cdn.codementor.io/badges/get_help_github.svg)](https://www.codementor.io/@johnnyb?utm_source=github&utm_medium=button&utm_term=johnnyb&utm_campaign=github)
 
@@ -36,6 +38,18 @@
 
 
 
+A minimal, beautiful macOS menu bar color picker. Click the swatch in the topbar, pick any color on screen with the native macOS magnifier loupe, and its #RRGGBB HEX value is copied to your clipboard.
+<center><h2><a href='https://ionicabizau.net/ColorClip'>☁️ Download & Install</a></h2></center>
+
+ - 🚀 <kbd>⇧⌘C</kbd> picks from anywhere, without opening the menu (the shortcut is configurable in the popover).
+ - 💻 Lives in the menu bar — no Dock icon.
+ - 🎨 Copies in the format you choose: HEX, RGB, RGBA, HSL, HSB or SwiftUI Color.
+ - 🖌 Remembers the last 8 colors; click a swatch to re-copy.
+ - 🔑 Optional launch-at-login toggle.
+ - ⚙️ Built with Swift Package Manager — compiles with a single command, no Xcode project and no Xcode IDE.
+ - ⚡ Lightweight (<1MB), fast, and free.
+
+[![](https://i.imgur.com/tvGwWMJ.png)](https://ionicabizau.net/ColorClip)
 
 
 
@@ -45,17 +59,6 @@
 
 
 
-
-
-## :cloud: Installation
-
-```sh
-# Using npm
-npm install --save colorclip
-
-# Using yarn
-yarn add colorclip
-```
 
 
 
