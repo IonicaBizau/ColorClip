@@ -17,7 +17,7 @@
     "url": "git+https://github.com/IonicaBizau/ColorClip.git"
   },
   "license": "MIT",
-  "author": "Ionică Bizău <bizauionica@gmail.com>",
+  "author": "Ionică Bizău <bizauionica@gmail.com> (https://ionicabizau.net)",
   "type": "commonjs",
   "main": "build.sh",
   "scripts": {
@@ -44,5 +44,21 @@
       },
       "[![](https://i.imgur.com/tvGwWMJ.png)](https://colorclip.ionicabizau.net)"
     ]
-  }
+  },
+  "files": [
+    "bin/",
+    "app/",
+    "lib/",
+    "dist/",
+    "src/",
+    "scripts/",
+    "resources/",
+    "menu/",
+    "cli.js",
+    "index.js",
+    "index.d.ts",
+    "bloggify.js",
+    "bloggify.json",
+    "bloggify/"
+  ]
 }
